@@ -1,0 +1,10 @@
+{
+  "expected": {
+    "one.bin": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "two.bin": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  "observed": {
+    "one.bin": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "three.bin": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+  }
+}
